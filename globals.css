@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --cream: #F5F0E8;
+  --cream-dark: #EDE6D8;
+  --ink: #1A1714;
+  --ink-soft: #2D2926;
+  --gold: #A8893A;
+  --gold-light: #C9A84C;
+  --gold-pale: #F0E8D0;
+  --gold-deep: #8A6E28;
+  --muted: #8A8279;
+  --muted-light: #B0A89C;
+  --card: #FFFFFF;
+  --border: #DDD4C0;
+  --border-light: #EDE6D8;
+  --error-bg: #FFF0EE;
+  --error-border: #F0C8C0;
+  --error-text: #8B3A2A;
+  --max-width: 480px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Center on desktop, mobile-first */
+#__next {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  min-height: 100vh;
+  background: var(--cream);
+  box-shadow: 0 0 40px rgba(0,0,0,0.08);
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] { -moz-appearance: textfield; }
+
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }

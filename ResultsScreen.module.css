@@ -1,0 +1,122 @@
+.identity {
+  background: var(--ink);
+  padding: 32px 24px;
+}
+.identityName {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 300;
+  color: var(--cream); margin-bottom: 4px;
+}
+.identityMeta {
+  font-size: 10px; color: var(--gold-light);
+  letter-spacing: 0.16em; text-transform: uppercase; line-height: 1.8;
+}
+
+.nguHanh {
+  background: var(--card);
+  padding: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.eyebrow {
+  font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+}
+.hanhRow { display: flex; gap: 6px; }
+.hanhItem { flex: 1; text-align: center; }
+.barWrap {
+  background: var(--cream); border-radius: 2px;
+  height: 3px; margin-bottom: 6px; overflow: hidden;
+}
+.bar { height: 100%; border-radius: 2px; width: 0; transition: width 1.2s ease; }
+.barMoc .bar { background: #6B8F5E; }
+.barHoa .bar { background: #C45C3A; }
+.barTho .bar { background: #A8893A; }
+.barKim .bar { background: #9A9A9A; }
+.barThuy .bar { background: #4A7FA5; }
+.hanhPct { font-size: 11px; font-weight: 500; color: var(--ink); margin-bottom: 2px; }
+.hanhName { font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+
+.block {
+  padding: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.blockNoBorder { border-bottom: none; }
+.blockTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px; font-weight: 400; color: var(--ink);
+  margin-bottom: 4px; margin-top: 10px;
+}
+.blockSub { font-size: 11px; color: var(--muted); margin-bottom: 14px; }
+.blockText { font-size: 14px; line-height: 1.78; color: var(--ink-soft); }
+.blockNote {
+  font-size: 13px; color: var(--muted); font-style: italic;
+  line-height: 1.6; margin-top: 10px;
+}
+
+.photoWrap { display: flex; gap: 14px; align-items: flex-start; margin-top: 10px; }
+.photoThumb {
+  width: 64px; height: 64px; border-radius: 50%;
+  object-fit: cover; border: 2px solid var(--gold); flex-shrink: 0;
+}
+.photoText { font-size: 14px; line-height: 1.75; color: var(--ink-soft); }
+
+.pttmCard {
+  background: var(--cream);
+  border-radius: 6px; padding: 16px; margin-bottom: 10px;
+}
+.pttmCard:last-child { margin-bottom: 0; }
+.pttmHeader { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+.pttmIcon {
+  width: 30px; height: 30px;
+  background: var(--gold-pale); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; flex-shrink: 0;
+}
+.pttmTitle { font-size: 13px; font-weight: 500; color: var(--ink); }
+.pttmReason { font-size: 12px; color: var(--muted); line-height: 1.6; margin-bottom: 6px; }
+.pttmAction { font-size: 12px; color: var(--gold-deep); font-style: italic; line-height: 1.5; }
+
+.quote {
+  background: var(--gold-pale);
+  border-left: 3px solid var(--gold);
+  padding: 18px; margin-bottom: 10px;
+  border-radius: 0 5px 5px 0;
+}
+.quote p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px; font-style: italic; line-height: 1.55; color: var(--ink);
+}
+.quoteAttr { font-size: 11px; color: var(--muted); letter-spacing: 0.08em; }
+
+.ctaBlock {
+  margin: 4px 24px 24px;
+  background: var(--ink); border-radius: 8px;
+  padding: 28px 24px; text-align: center;
+}
+.ctaEyebrow {
+  font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold-light); margin-bottom: 10px;
+}
+.ctaTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 300; color: var(--cream);
+  line-height: 1.25; margin-bottom: 8px;
+}
+.ctaSub { font-size: 12px; color: var(--muted-light); margin-bottom: 22px; line-height: 1.6; }
+.ctaBtn {
+  background: var(--gold); color: var(--ink); border: none;
+  border-radius: 3px; padding: 15px;
+  font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+  font-family: 'Inter', sans-serif; font-weight: 600;
+  width: 100%; transition: background 0.2s;
+}
+.ctaBtn:hover { background: var(--gold-light); }
+
+.resetLink {
+  display: block; text-align: center;
+  font-size: 12px; color: var(--muted);
+  padding: 16px; width: 100%;
+  background: none; border: none;
+  letter-spacing: 0.08em; margin-bottom: 20px;
+}
+.resetLink:hover { color: var(--ink); }

@@ -1,0 +1,55 @@
+.wrap { padding: 80px 24px; text-align: center; }
+
+.sigil {
+  width: 60px; height: 60px;
+  margin: 0 auto 28px;
+  position: relative;
+}
+.ring {
+  position: absolute; inset: 0;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold-pale);
+  border-top-color: var(--gold);
+  animation: spin 1.4s linear infinite;
+}
+.ring2 {
+  position: absolute; inset: 8px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  border-bottom-color: var(--gold-light);
+  animation: spin 2s linear infinite reverse;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 300;
+  color: var(--ink); margin-bottom: 8px;
+}
+.sub { font-size: 12px; color: var(--muted); line-height: 1.7; }
+
+.steps { margin-top: 32px; text-align: left; }
+.step {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-light);
+  font-size: 12px; color: var(--muted);
+  opacity: 0.4;
+  transition: opacity 0.5s;
+}
+.done { opacity: 1; color: var(--ink); }
+.stepActive { opacity: 1; color: var(--gold-deep); }
+
+.stepDot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--border);
+  flex-shrink: 0;
+  transition: background 0.3s;
+}
+.done .stepDot { background: var(--gold); }
+.stepActive .stepDot {
+  background: var(--gold-deep);
+  animation: pulse 1s ease-in-out infinite;
+}
+@keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.4); } }

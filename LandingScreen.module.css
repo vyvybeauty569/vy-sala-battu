@@ -1,0 +1,180 @@
+.hero {
+  background: var(--ink);
+  padding: 48px 24px 40px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(168,137,58,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+.eyebrow {
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: 16px;
+}
+.title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 16px;
+}
+.title em {
+  font-style: italic;
+  color: var(--gold-light);
+  display: block;
+}
+.desc {
+  font-size: 13px;
+  color: var(--muted-light);
+  line-height: 1.75;
+  margin-bottom: 32px;
+}
+.cta {
+  background: var(--gold);
+  color: var(--ink);
+  border: none;
+  border-radius: 3px;
+  padding: 16px 24px;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  width: 100%;
+  transition: background 0.2s;
+}
+.cta:hover { background: var(--gold-light); }
+
+/* Trust */
+.trust {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+}
+.trustItem {
+  flex: 1;
+  text-align: center;
+  padding: 0 8px;
+  border-right: 1px solid var(--border);
+}
+.trustItem:last-child { border-right: none; }
+.trustNum {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.trustLabel {
+  font-size: 9px;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+
+/* How it works */
+.how {
+  padding: 32px 24px;
+  border-bottom: 1px solid var(--border);
+}
+.sectionEyebrow {
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+.sectionTitle {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 24px;
+  line-height: 1.2;
+}
+.steps { display: flex; flex-direction: column; gap: 16px; }
+.step { display: flex; gap: 16px; align-items: flex-start; }
+.stepNum {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 300;
+  color: var(--gold-pale);
+  line-height: 1;
+  min-width: 28px;
+  text-align: center;
+  margin-top: -2px;
+}
+.stepTitle { font-size: 13px; font-weight: 500; color: var(--ink); margin-bottom: 2px; }
+.stepDesc { font-size: 12px; color: var(--muted); line-height: 1.6; }
+
+/* Testimonials */
+.testi {
+  padding: 32px 24px;
+  background: var(--cream-dark);
+  border-bottom: 1px solid var(--border);
+}
+.testiCard {
+  background: var(--card);
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+.testiCard:last-child { margin-bottom: 0; }
+.testiText {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  margin-bottom: 12px;
+}
+.testiMeta { font-size: 11px; color: var(--muted); }
+.testiName { font-weight: 500; color: var(--ink); }
+
+/* About */
+.about { padding: 32px 24px; border-bottom: 1px solid var(--border); }
+.aboutTag {
+  display: inline-block;
+  background: var(--gold-pale);
+  color: var(--gold-deep);
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 2px;
+  margin-bottom: 16px;
+}
+.aboutText {
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--ink-soft);
+  margin-bottom: 12px;
+}
+.aboutCta {
+  background: var(--ink);
+  color: var(--cream);
+  border: none;
+  border-radius: 3px;
+  padding: 15px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-family: 'Inter', sans-serif;
+  font-weight: 500;
+  width: 100%;
+  margin-top: 16px;
+  transition: background 0.2s;
+}
+.aboutCta:hover { background: var(--ink-soft); }
